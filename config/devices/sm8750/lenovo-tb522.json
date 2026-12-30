@@ -123,7 +123,7 @@
       {"name": "DBI Dump", "addr": "0xB81C0000", "length": "0x05770000"},
       {"name": "DXE Heap Low", "addr": "0xBD930000", "length": "0x046D0000"},
       {"name": "Qcom Ramoops", "addr": "0xC2000000", "length": "0x000C0000"},
-      {"name": "DXE Heap", "addr": "0xC20C0000", "length": "0x15F40000"},
+      {"name": "DXE Heap", "addr": "0xC20C0000", "length": "0x15340000"},
       {"name": "Kernel Log", "addr": "0xF3000000", "length": "0x00200000"},
       {"name": "Display Reserved", "addr": "0xFC800000", "length": "0x02B00000"},
       {"name": "UEFI FD", "addr": "0xFF300000", "length": "0x00400000"}
